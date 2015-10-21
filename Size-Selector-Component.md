@@ -1,9 +1,12 @@
 # Size Selector
 
-**Description:** A dropdown component that allows user to filter a category by size.
+**Description:** A dropdown component that allows user to filter a category by size. When the user changes the dropdown value it triggers a JS function.
 
-**JS requirements:**
-Call `sizeSelector(categoryUrl, sizeId)` the 1st argument `categoryUrl` is a DemandWare pipeline link to the category you want to filter. The second argument `sizeId` should be the ID of the select box you're triggering from. 
+**How it works:**
+-`sizeSelector(categoryUrl, sizeId)` is called by onchange event on the selectbox.
+- _**categoryUrl**_ - A DemandWare pipeline to the category you want to filter.
+- _**sizeId**_ - The ID of the select box you're triggering from. 
+
 e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','SizeSelect');">`
 
 **Code example:**
