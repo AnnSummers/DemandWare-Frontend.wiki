@@ -11,15 +11,15 @@ e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cg
 
 ** Code required **
 ```html
-        <label>
-            <select id="mySize" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','mySize');">
-                <option selected="selected" value="">Clothing Size</option>
-                <option value="SMALL">Small</option>
-                <option value="MEDIUM">Medium</option>
-                <option value="LARGE">Large</option>
-            </select>
-        </label>
-    </div>
+<form>
+    <label>
+        <select id="mySize" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','mySize');">
+            <option selected="selected" value="">Clothing Size</option>
+            <option value="SMALL">Small</option>
+            <option value="MEDIUM">Medium</option>
+            <option value="LARGE">Large</option>
+        </select>
+    </label>
 </form>
 <script type="text/javascript">
 function sizeSelector(categoryUrl, sizeId) {
