@@ -3,7 +3,7 @@
 **Description:** A dropdown component that allows user to filter a category by size.
 
 **Code example:**
-``
+```javascript
     <form name="formShopSize" class="SizeForm" method="post" action="$httpUrl('Search-Show','cgid','special-offers-sale')$">
         <p class="sizeTitle">SHOP BY SIZE:</p>
         <div class="styled-select">
@@ -79,4 +79,4 @@
         }
     }
     </script>
-``
+```
