@@ -9,8 +9,33 @@
 
 e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','SizeSelect');">`
 
+** Code required **
+```html
+        <label>
+            <select id="mySize" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','mySize');">
+                <option selected="selected" value="">Clothing Size</option>
+                <option value="SMALL">Small</option>
+                <option value="MEDIUM">Medium</option>
+                <option value="LARGE">Large</option>
+            </select>
+        </label>
+    </div>
+</form>
+<script type="text/javascript">
+function sizeSelector(categoryUrl, sizeId) {
+    var size = document.getElementById(sizeId).value;
+    if ( size && size != "" ){
+        categoryUrl += '#prefn1=size&prefv1=' + size;
+        window.location.href = categoryUrl;
+    } else {
+        alert('Please select a size.');
+    }
+}
+</script>
+```
+
 **Code example:**
-```javascript
+```html
 <form name="formShopSize" class="SizeForm" method="post" action="$httpUrl('Search-Show','cgid','special-offers-sale')$">
     <p class="sizeTitle">SHOP BY SIZE:</p>
     <div class="styled-select">
