@@ -2,6 +2,10 @@
 
 **Description:** A dropdown component that allows user to filter a category by size.
 
+**JS requirements:**
+Call `sizeSelector(categoryUrl, sizeId)` the 1st argument `categoryUrl` is a DemandWare pipeline link to the category you want to filter. The second argument `sizeId` should be the ID of the select box you're triggering from. 
+e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','SizeSelect');">`
+
 **Code example:**
 ```javascript
     <form name="formShopSize" class="SizeForm" method="post" action="$httpUrl('Search-Show','cgid','special-offers-sale')$">
@@ -69,8 +73,8 @@
         </div>
     </form>
     <script type="text/javascript">
-    function sizeSelector(categoryUrl, sizeId) {
-        var size = document.getElementById(sizeId).value;
+    function sizeSelector(categoryUrl, elementId) {
+        var size = document.getElementById(elementId).value;
         if ( size && size != "" ){
             categoryUrl += '#prefn1=size&prefv1=' + size;
             window.location.href = categoryUrl;
