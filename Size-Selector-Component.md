@@ -9,7 +9,7 @@
 
 e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','SizeSelect');">`
 
-**Code required**
+**Code required:**
 ```html
 <form>
     <label>
@@ -34,7 +34,7 @@ function sizeSelector(categoryUrl, sizeId) {
 </script>
 ```
 
-**Code example:**
+**Working example:**
 ```html
 <form name="formShopSize" class="SizeForm" method="post" action="$httpUrl('Search-Show','cgid','special-offers-sale')$">
     <p class="sizeTitle">SHOP BY SIZE:</p>
