@@ -1,6 +1,4 @@
-# Size Selector
-
-**Description:** A dropdown component that allows user to filter a category by size. When the user changes the dropdown value it triggers a JS function.
+A dropdown component that allows user to filter a category by size. When the user changes the dropdown value it triggers a JS function.
 
 **How it works:**
 -`sizeSelector(categoryUrl, sizeId)` is called by onchange event on the selectbox.
