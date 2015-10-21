@@ -19,7 +19,7 @@
         </select>
     </label>
 </form>
-<script type="text/javascript">
+<script>
 function sizeSelector(categoryUrl, sizeId) {
     var size = document.getElementById(sizeId).value;
     if ( size && size != "" ){
@@ -98,7 +98,7 @@ function sizeSelector(categoryUrl, sizeId) {
         </label>
     </div>
 </form>
-<script type="text/javascript">
+<script>
 function sizeSelector(categoryUrl, sizeId) {
     var size = document.getElementById(sizeId).value;
     if ( size && size != "" ){
