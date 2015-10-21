@@ -4,7 +4,7 @@
 
 **Code example:**
 ``
-<form name="formShopSize" class="SizeForm" method="post" action="$httpUrl('Search-Show','cgid','special-offers-sale')$">
+    <form name="formShopSize" class="SizeForm" method="post" action="$httpUrl('Search-Show','cgid','special-offers-sale')$">
         <p class="sizeTitle">SHOP BY SIZE:</p>
         <div class="styled-select">
             <label>
