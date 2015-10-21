@@ -3,7 +3,7 @@
 **Description:** A dropdown component that allows user to filter a category by size.
 
 **Code example:**
-``
+``html
 <style>
     .category_highlights__item.clearancebox img {
         box-sizing: border-box;
