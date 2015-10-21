@@ -1,5 +1,7 @@
-#Web Design Wiki#
+#Web Design Wiki
 
-How-to's:
-- 
+##How-to's
+
+**Components:**
+- [Size Selector](https://github.com/AnnSummers/DemandWare-Frontend/wiki/Size-Selector-Component)
 
