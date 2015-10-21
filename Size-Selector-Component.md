@@ -7,14 +7,12 @@
 - _**categoryUrl**_ - A DemandWare pipeline to the category you want to filter.
 - _**sizeId**_ - The ID of the select box you're triggering from. 
 
-e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','SizeSelect');">`
-
 **Code required:**
 ```html
 <form>
     <label>
         <select id="mySize" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','mySize');">
-            <option selected="selected" value="">Clothing Size</option>
+            <option selected="selected" value="">Select a size</option>
             <option value="SMALL">Small</option>
             <option value="MEDIUM">Medium</option>
             <option value="LARGE">Large</option>
