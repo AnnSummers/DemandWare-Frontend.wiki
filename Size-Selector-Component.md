@@ -9,7 +9,7 @@
 
 e.g. `<select id="SizeSelect" onchange="sizeSelector('$httpUrl('Search-Show','cgid','special-offers-sale')$','SizeSelect');">`
 
-** Code required **
+**Code required**
 ```html
 <form>
     <label>
