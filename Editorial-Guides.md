@@ -2,7 +2,8 @@
 
 Before creating decide on a column layout for the guide based on brief.You can see example modules and column layouts here: [Guide Template](http://staging.web.annsummers.demandware.net/s/AS-GB/guide-template-v1.html)
 
-**ALL WORK SHOULD BE DONE IN DEV (not staging) to avoid turning on/off daily if approval is slow**
+**ALL WORK SHOULD BE DONE IN DEV (not staging)**
+This will help to avoid having to turn categories/content off daily if approval is slow
 
 ***
 
