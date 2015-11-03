@@ -2,6 +2,8 @@
 
 Before creating decide on a column layout for the guide based on brief.You can see example modules and column layouts here: [Guide Template](http://staging.web.annsummers.demandware.net/s/AS-GB/guide-template-v1.html)
 
+**ALL WORK SHOULD BE DONE IN DEV (not staging) to avoid turning on/off daily if approval is slow**
+
 ***
 
 ## 1. Add a Content Asset for this new guide
@@ -29,4 +31,9 @@ To get the new guide to show in the mega nav you will need to create a subcatego
  - Assign rendering template of `rendering/category/categorylanding`
 
 ## 6. Assign the Content Asset to the subcategorie's Content Slot
-`catlanding-banner-carousel` should be assigned to the Content Asset (leave the rest empty!)
+catlanding-banner-carousel should be assigned to the Content Asset (leave the rest empty!)
+
+## 7. Redirect the Content Asset to the Subcategory URL
+By default all Assets are viewable on a static URL e.g. /__mens-guide-to-buying-sexy-lingerie.html create a redirect rule to point this page back to the subcategory.
+
+## 8. BOOM! (Go seek approval of the marketing gurus)
