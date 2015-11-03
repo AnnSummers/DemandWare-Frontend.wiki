@@ -21,9 +21,11 @@ e.g.
 ## 4. Cleaning up guide content
 Since MS Word inserts characters etc you will need to convert the content using something like: http://wordtohtml.net/ (it may generate some cruddy tags that you can remove yourself though)
 
-## 4. Add a subcategory
+## 5. Add a subcategory
 To get the new guide to show in the mega nav you will need to create a subcategory under 'Help to Buy' for relevant parent category. Using the guide name for the category id e.g. `mens-guide-to-buying-sexy-lingerie` and naming the category accordingly.
-#### Add the following set-up to the subcategory
+##### Add the following set-up to the subcategory
  - Assign 4 x gift cards to the subcategory (or it won't show).
  - Set 'Online' and 'Show in Menu' both to true
  - Assign rendering template of `rendering/category/categorylanding`
+
+## 6. Assign the Content Asset to the subcategorie's Content Slot config `catlanding-banner-carousel` (leave the rest empty!)
