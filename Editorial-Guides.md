@@ -28,4 +28,5 @@ To get the new guide to show in the mega nav you will need to create a subcatego
  - Set 'Online' and 'Show in Menu' both to true
  - Assign rendering template of `rendering/category/categorylanding`
 
-## 6. Assign the Content Asset to the subcategorie's Content Slot config `catlanding-banner-carousel` (leave the rest empty!)
+## 6. Assign the Content Asset to the subcategorie's Content Slot
+`catlanding-banner-carousel` should be assigned to the Content Asset (leave the rest empty!)
