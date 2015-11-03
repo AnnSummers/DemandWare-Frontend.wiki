@@ -12,7 +12,8 @@ Then the Content Asset should be named:
 (*Underscores indicate to us that the Asset should not be viewable on the regular .html URL directly, but is shown via a Content Slot instead)
 
 ## 3. Creating your html
-**Do not code directly in DemandWare!** (Please.). Instead code the HTML and save it in `[Mac Server]/Current Work/Work/web-design/Jobs/JO00025 - EPIPHANY GUIDES/` and save using the name of the Content Asset e.g.
-``__mens-guide-to-buying-sexy-lingerie.html`
+**Do not code directly in DemandWare!** (Please.). Instead code the HTML and save it in `[Mac Server]/Current Work/Work/web-design/Jobs/JO00025 - EPIPHANY GUIDES/` and save using the name of the Content Asset 
+e.g.
+`__mens-guide-to-buying-sexy-lingerie.html`
 
 http://wordtohtml.net/
